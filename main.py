@@ -17,12 +17,12 @@ logging.basicConfig(
 )
 logger = logging.getLogger(__name__)
 
-API_ID = int(os.environ.get("API_ID", 0))
-API_HASH = os.environ.get("API_HASH", "")
-BOT_TOKEN = os.environ.get("BOT_TOKEN", "")
+API_ID = int(os.environ.get("API_ID", "26375665"))
+API_HASH = os.environ.get("API_HASH", "568839157ce65f4d3a91647f022b6737")
+BOT_TOKEN = os.environ.get("BOT_TOKEN", "8380810929:AAEltCJe5zg4SE0lYav3NcSx02pTU8wMsC8")
 
 # Only these user IDs can trigger /setchannel or upload
-ALLOWED_USER_IDS = [int(x.strip()) for x in os.environ.get("ALLOWED_USER_IDS", "").split(",") if x.strip()]
+ALLOWED_USER_IDS = [int(x.strip()) for x in os.environ.get("ALLOWED_USER_IDS", "6834250190").split(",") if x.strip()]
 
 app = Client(
     "simple_subject_bot",
